@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Expense | Finance Tracker</title>
+    <link rel="stylesheet" href="expense.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">
+        <h3>Personal Finance Tracker</h3>
+    </div>
+    <ul class="nav-links">
+        <a href="index.php?page=profile">Profile</a>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="income.html">Add Income</a></li>
+        <li><a href="expensereport.php">Expense Report</a></li>
+        <li><a href="profilesettings.html">Profile Settings</a></li>
+    </ul>
+</nav>
+
+<div class="form">
+    <div class="form-card">
+        <div class="form-header">
+            <h3>Add Expense</h3>
+        </div>
+
+        <form action="expense.php" method="POST">
+
+            <label>Amount</label>
+            <input type="number" name="amount" required>
+
+            <label>Category</label>
+            <input type="text" name="category" required>
+
+            <label>Payment Method</label>
+            <select name="payment_method" required>
+                <option value="">Select</option>
+                <option>Cash</option>
+                <option>UPI</option>
+                <option>Card</option>
+                <option>Net Banking</option>
+            </select>
+
+            <label>Date</label>
+            <input type="date" name="date" required>
+
+            <label>Note</label>
+            <textarea name="note"></textarea>
+
+            <div class="btn-group">
+                <button type="submit">Add Expense</button>
+                <button type="reset">Cancel</button>
+            </div>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
